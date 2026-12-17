@@ -1,0 +1,439 @@
+{
+  "source": "Original course-provided Unicorn_Companies.csv; historical snapshot",
+  "units": "USD billions",
+  "original": {
+    "rows": 1074,
+    "columns": 10,
+    "distinct_names": 1073,
+    "distinct_country_labels": 46,
+    "raw_industries": 16,
+    "normalized_industries": 15,
+    "missing_city": 16,
+    "missing_investors": 1,
+    "duplicate_rows": 0,
+    "valuation_total": 3711,
+    "valuation_mean": 3.4553072625698324,
+    "valuation_median": 2,
+    "known_funding": 591.82,
+    "funding_known_records": 1062,
+    "funding_unknown_records": 12,
+    "funding_zero_records": 1,
+    "negative_year_intervals": 1,
+    "median_valid_years": 6,
+    "mean_valid_years": 7.011183597390494,
+    "pearson": 0.5983840764727592,
+    "first_joined": "2007-07-02",
+    "last_joined": "2022-04-05",
+    "joined_after_march": 3
+  },
+  "modified": {
+    "rows": 1074,
+    "columns": 10,
+    "distinct_names": 1071,
+    "distinct_country_labels": 47,
+    "raw_industries": 17,
+    "missing_city": 17,
+    "missing_investors": 0,
+    "duplicate_rows": 0,
+    "valuation_total": 3701,
+    "known_funding": 591.287,
+    "funding_unknown_records": 12,
+    "negative_year_intervals": 1
+  },
+  "comparison": {
+    "unique_name_matches": 1067,
+    "only_original_names": [
+      "Cresta",
+      "Loom"
+    ],
+    "only_modified_names": [],
+    "changed_fields": {
+      "valuation": 0,
+      "joined_date": 0,
+      "industry": 25,
+      "city": 0,
+      "country": 0,
+      "continent": 0,
+      "year_founded": 2,
+      "funding": 0,
+      "select_investors": 1
+    }
+  },
+  "country_columns": [
+    "records",
+    "valuation_usd_b"
+  ],
+  "countries": {
+    "United States": [
+      562,
+      1933
+    ],
+    "China": [
+      173,
+      696
+    ],
+    "India": [
+      65,
+      196
+    ],
+    "United Kingdom": [
+      43,
+      195
+    ],
+    "Germany": [
+      26,
+      72
+    ],
+    "France": [
+      24,
+      55
+    ],
+    "Israel": [
+      20,
+      39
+    ],
+    "Canada": [
+      19,
+      49
+    ],
+    "Brazil": [
+      16,
+      37
+    ],
+    "Singapore": [
+      12,
+      21
+    ],
+    "South Korea": [
+      12,
+      41
+    ],
+    "Australia": [
+      8,
+      56
+    ],
+    "Mexico": [
+      6,
+      16
+    ],
+    "Indonesia": [
+      6,
+      28
+    ],
+    "Hong Kong": [
+      6,
+      18
+    ],
+    "Sweden": [
+      6,
+      63
+    ],
+    "Netherlands": [
+      6,
+      19
+    ],
+    "Ireland": [
+      5,
+      9
+    ],
+    "Switzerland": [
+      5,
+      8
+    ],
+    "Japan": [
+      5,
+      8
+    ],
+    "Norway": [
+      4,
+      5
+    ],
+    "Finland": [
+      4,
+      12
+    ],
+    "Turkey": [
+      3,
+      16
+    ],
+    "Belgium": [
+      3,
+      8
+    ],
+    "United Arab Emirates": [
+      3,
+      5
+    ],
+    "Spain": [
+      3,
+      4
+    ],
+    "Austria": [
+      2,
+      7
+    ],
+    "Chile": [
+      2,
+      3
+    ],
+    "Denmark": [
+      2,
+      7
+    ],
+    "Colombia": [
+      2,
+      6
+    ],
+    "Thailand": [
+      2,
+      3
+    ],
+    "Vietnam": [
+      2,
+      5
+    ],
+    "South Africa": [
+      2,
+      3
+    ],
+    "Philippines": [
+      2,
+      3
+    ],
+    "Estonia": [
+      2,
+      13
+    ],
+    "Argentina": [
+      1,
+      2
+    ],
+    "Bahamas": [
+      1,
+      32
+    ],
+    "Bermuda": [
+      1,
+      2
+    ],
+    "Czech Republic": [
+      1,
+      1
+    ],
+    "Croatia": [
+      1,
+      1
+    ],
+    "Italy": [
+      1,
+      1
+    ],
+    "Lithuania": [
+      1,
+      5
+    ],
+    "Luxembourg": [
+      1,
+      2
+    ],
+    "Malaysia": [
+      1,
+      2
+    ],
+    "Nigeria": [
+      1,
+      2
+    ],
+    "Senegal": [
+      1,
+      2
+    ]
+  },
+  "continent_columns": [
+    "records",
+    "valuation_usd_b"
+  ],
+  "continents": {
+    "North America": [
+      589,
+      2032
+    ],
+    "Asia": [
+      310,
+      1067
+    ],
+    "Europe": [
+      143,
+      503
+    ],
+    "South America": [
+      21,
+      48
+    ],
+    "Oceania": [
+      8,
+      56
+    ],
+    "Africa": [
+      3,
+      5
+    ]
+  },
+  "industry_columns": [
+    "records",
+    "valuation_usd_b",
+    "known_funding_usd_b"
+  ],
+  "industries": {
+    "fintech": [
+      224,
+      882,
+      107.996
+    ],
+    "internet software & services": [
+      205,
+      595,
+      72.955
+    ],
+    "e-commerce & direct-to-consumer": [
+      111,
+      426,
+      74.437
+    ],
+    "artificial intelligence": [
+      84,
+      377,
+      46.802
+    ],
+    "health": [
+      74,
+      198,
+      33.944
+    ],
+    "other": [
+      58,
+      252,
+      40.044
+    ],
+    "supply chain, logistics, & delivery": [
+      57,
+      177,
+      44.393
+    ],
+    "cybersecurity": [
+      50,
+      129,
+      21.932
+    ],
+    "data management & analytics": [
+      41,
+      136,
+      17.981
+    ],
+    "mobile & telecommunications": [
+      38,
+      89,
+      14.884
+    ],
+    "hardware": [
+      34,
+      99,
+      21.385
+    ],
+    "auto & transportation": [
+      31,
+      99,
+      35.074
+    ],
+    "edtech": [
+      28,
+      100,
+      21.875
+    ],
+    "consumer & retail": [
+      25,
+      106,
+      25.492
+    ],
+    "travel": [
+      14,
+      46,
+      12.626
+    ]
+  },
+  "joined_years": {
+    "2007": 1,
+    "2011": 2,
+    "2012": 4,
+    "2013": 3,
+    "2014": 13,
+    "2015": 35,
+    "2016": 21,
+    "2017": 44,
+    "2018": 103,
+    "2019": 104,
+    "2020": 108,
+    "2021": 520,
+    "2022": 116
+  },
+  "investor_mentions": {
+    "Accel": 60,
+    "Andreessen Horowitz": 53,
+    "Tiger Global Management": 53,
+    "Sequoia Capital China": 48,
+    "Sequoia Capital": 47,
+    "Insight Partners": 47,
+    "SoftBank Group": 34,
+    "General Catalyst": 34,
+    "Lightspeed Venture Partners": 34,
+    "Index Ventures": 32
+  },
+  "top_valuations": [
+    [
+      "Bytedance",
+      180
+    ],
+    [
+      "SpaceX",
+      100
+    ],
+    [
+      "SHEIN",
+      100
+    ],
+    [
+      "Stripe",
+      95
+    ],
+    [
+      "Klarna",
+      46
+    ],
+    [
+      "Canva",
+      40
+    ],
+    [
+      "Checkout.com",
+      40
+    ],
+    [
+      "Instacart",
+      39
+    ],
+    [
+      "JUUL Labs",
+      38
+    ],
+    [
+      "Databricks",
+      38
+    ]
+  ],
+  "quality_notes": [
+    "South Africa assigned both Africa and Asia (Promasidor Holdings in Asia).",
+    "Original Bolt names refer to different country/industry entries, not necessarily duplicates.",
+    "Original Yidian Zixun has negative year interval.",
+    "Modified file has repeated names BrewDog, ZocDoc, SoundHound and inconsistent country labels."
+  ]
+}
